@@ -1,83 +1,53 @@
-## Hi there 👋
+# Walter Garikai Masvikeni
 
-<!--Walter Garikai Masvikeni
+**Software Developer | AI & Knowledge Systems Builder | Food Science Professional**  
+Zimbabwe 🇿🇼 · Open to international remote opportunities
 
-AI Application Developer | Full-Stack Engineer | DevOps & Digital Transformation
+I build practical digital products that connect software engineering, artificial intelligence, research, education and industry. My work focuses on turning complex information and operational problems into useful, maintainable applications.
 
-Zimbabwe 🇿🇼 | Open to International Remote Opportunities
+## What I work on
 
-I build practical software products combining artificial intelligence, modern web technologies, knowledge systems and industry-specific expertise.
+- **AI and knowledge systems:** retrieval-augmented generation (RAG), document processing, research assistants and source-grounded answers.
+- **Web application development:** product interfaces, APIs and full-stack applications.
+- **Deployment and infrastructure:** Docker-based services, Linux environments, deployment workflows and application operations.
+- **Food systems:** applying food science and quality-management experience to post-harvest loss reduction and food-industry tools.
 
-I am the founder of ChengetAI Labs, where I work on technology initiatives across AI, academic research, education and agricultural intelligence.
+## Selected projects
 
-Technical Stack
+### [ROSERAG](https://github.com/wgmasvix-hue/ROSERAG)
+An open-source RAG and institutional knowledge-system project, designed around document ingestion, retrieval and traceable answers.
 
-Languages: Go, JavaScript, TypeScript
+### [DARE DSpace Installation Package](https://github.com/wgmasvix-hue/DARE-DSPACE-9-INSTALLATION-PACKAGE)
+A deployment toolkit for institutional digital repositories, with Docker Compose configuration and operational scripts.
 
-Frontend: Next.js, React
+### [ChengetAI Food Intelligence](https://github.com/wgmasvix-hue/chengetai-food-intelligence)
+A food-intelligence project exploring technology-supported solutions for food systems.
 
-Backend: Node.js, REST APIs, Supabase
+### [DARE Greenbook](https://github.com/wgmasvix-hue/Dare.greenbook)
+An AI-assisted knowledge and learning project. Documentation and implementation details are being expanded.
 
-Databases: PostgreSQL, Prisma
+## Technologies and areas of practice
 
-DevOps: Docker, Docker Compose, Linux, GitHub, CI/CD, Kubernetes
+- **Languages and web:** Go, JavaScript, TypeScript, Node.js, Next.js and React
+- **Data and APIs:** PostgreSQL, Supabase, Prisma and REST APIs
+- **AI:** LLM integrations, RAG workflows, embeddings and document processing
+- **Infrastructure:** Docker, Docker Compose, Linux, Git and CI/CD
+- **Platforms:** DSpace and Solr
 
-AI: LLM integrations, Retrieval-Augmented Generation (RAG), intelligent search, AI-assisted research
+I apply these tools across active projects; the exact stack varies by repository.
 
-Knowledge Systems: DSpace, Apache Solr, digital repositories
+## Professional background
 
-Featured Projects
+- **Founder — ChengetAI Labs:** developing digital products for knowledge access, education and food systems.
+- **Founder — Frostline Solutions:** food-processing technology, production operations and technical consultancy.
+- **Food Science graduate — University of Zimbabwe (2012).**
+- **Earlier experience:** quality control in brewing, food manufacturing and tertiary education advisory work.
 
-ROSERAG
+My professional background combines food science, quality and production systems with hands-on digital product development.
 
-Academic-grade retrieval-augmented generation and institutional knowledge infrastructure.
+## Connect
 
-https://github.com/wgmasvix-hue/ROSERAG
+- [GitHub](https://github.com/wgmasvix-hue)
+- [LinkedIn](https://www.linkedin.com/in/walter-masvikeni-59756754)
 
-DARE Digital Library
-
-African academic discovery, digital repositories and intelligent research infrastructure.
-
-https://github.com/wgmasvix-hue/DARE-DSPACE-9-INSTALLATION-PACKAGE
-
-ChengetAI Food Intelligence
-
-Technology initiatives connecting food science, agricultural intelligence and digital innovation.
-
-https://github.com/wgmasvix-hue/chengetai-food-intelligence
-
-Professional Background
-
-- Founder, ChengetAI Labs
-- Founder, Frostline Solutions Zimbabwe
-- Food Science graduate, University of Zimbabwe
-- Food manufacturing, quality assurance and technical consultancy experience
-
-What I'm Interested In
-
-- Remote AI engineering opportunities
-- Full-stack and backend development
-- DevOps and cloud infrastructure
-- AI-powered knowledge management
-- Open-source software
-- International technology collaborations
-
-Connect
-
-- LinkedIn: https://www.linkedin.com/in/walter-masvikeni-59756754
-- GitHub: https://github.com/wgmasvix-hue
-
-Building useful technology. Solving real problems. From Zimbabwe to the world.
-**wgmasvix-hue/wgmasvix-hue** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I welcome opportunities to collaborate on useful software, AI-enabled knowledge tools and technology for real-world industry problems.
